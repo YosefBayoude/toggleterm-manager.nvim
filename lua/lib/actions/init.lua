@@ -79,6 +79,7 @@ function M.create_and_name_term(prompt_bufnr, exit_on_action, default_name)
 						term.on_open = nil
 					end)
 				end
+			vim.api.nvim_buf_set_keymap(term.bufnr, "n", ";", "<cmd>close<CR>", {noremap = true, silent = true})
 			end
 
 			if exit_on_action then
